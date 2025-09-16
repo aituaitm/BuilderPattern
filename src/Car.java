@@ -1,7 +1,7 @@
 public class Car {
-    private final String engine;
-    private final int seats;
-    private final boolean gps;
+    private String engine;
+    private int seats;
+    private boolean gps;
 
     private Car(Builder builder) {
         this.engine = builder.engine;
@@ -16,6 +16,18 @@ public class Car {
                 ", Seats=" + seats +
                 ", GPS=" + gps +
                 '}';
+    }
+
+    public void setEngine(String engine) {
+        this.engine = engine;
+    }
+
+    public void setSeats(int seats) {
+        this.seats = seats;
+    }
+
+    public void setGps(boolean gps) {
+        this.gps = gps;
     }
 
     public static class Builder {
